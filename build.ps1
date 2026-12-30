@@ -6,10 +6,10 @@ $root = $PSScriptRoot
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 
 # Name of the lab, used on every page. Change it here and run this script again.
-$lab = 'Kabir Lab'
+$lab = 'Bioinformatics and Data Science Lab'
 
 $pages = @(
-  @{ file='index.html';        nav='Home';         title="$lab | JSTU";          desc="$lab at Jamalpur Science & Technology University, Bangladesh: machine learning for EEG, brain-computer interfaces and Bangla language." }
+  @{ file='index.html';        nav='Home';         title="$lab | JSTU";          desc="$lab at Jamalpur Science & Technology University, Bangladesh: machine learning for biomedical research, disease diagnosis, drug screening, and natural language processing." }
   @{ file='research.html';     nav='Research';     title="Research | $lab";      desc="Research themes and funded projects of $lab." }
   @{ file='publications.html'; nav='Publications'; title="Publications | $lab";  desc="Journal articles, conference papers and technical reports from $lab." }
   @{ file='people.html';       nav='People';       title="People | $lab";        desc="Members of $lab." }

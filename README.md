@@ -1,4 +1,4 @@
-# Kabir Lab website
+# Bioinformatics and Data Science Lab website
 
 Static site for GitHub Pages.
 
