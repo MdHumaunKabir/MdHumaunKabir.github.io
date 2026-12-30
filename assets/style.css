@@ -56,6 +56,7 @@ a:hover { text-decoration-thickness: 2px; }
   gap: 0.4rem 2rem; padding-block: 1rem;
 }
 .brand { font-weight: 700; font-size: 1.15rem; text-decoration: none; }
+.brand span { display: block; margin-top: 0.25rem; font-weight: 600; font-size: 0.95rem; color: var(--accent); }
 .site-head nav { display: flex; flex-wrap: wrap; gap: 0 1.4rem; }
 .site-head nav a { color: var(--text); text-decoration: none; padding: 0.4rem 0; border-bottom: 2px solid transparent; }
 .site-head nav a:hover { color: var(--accent); }
@@ -71,6 +72,11 @@ a:hover { text-decoration-thickness: 2px; }
 section { margin-top: 4rem; }
 .page-head + section { margin-top: 2.5rem; }
 .sec-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.3rem 2rem; margin-bottom: 1.2rem; }
+
+/* Home cover; the background matches the image */
+.cover { background: #0f2a40; }
+.cover img { display: block; width: 100%; max-width: 1440px; height: auto; margin-inline: auto; }
+@media (min-width: 1441px) { .cover img { -webkit-mask-image: linear-gradient(to right, transparent, #000 4.5%); mask-image: linear-gradient(to right, transparent, #000 4.5%); } }
 
 /* Home hero */
 .hero { background: var(--band); padding-block: clamp(2.5rem, 6vw, 5rem); }
@@ -98,6 +104,9 @@ section { margin-top: 4rem; }
 .people .meta { color: var(--muted); }
 .theme .links { margin-top: 0.9rem; }
 
+.portrait { display: block; width: 13rem; height: auto; border-radius: 4px; margin-bottom: 1.2rem; }
+.plain { margin: 0.6rem 0 0; padding-left: 1.2rem; }
+
 /* Themes */
 .themes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.2rem 4rem; }
 .themes > div { border-top: 2px solid var(--ink); padding-top: 1rem; }
@@ -120,6 +129,15 @@ section { margin-top: 4rem; }
 .rows .meta { color: var(--muted); }
 .rows.tight > li { grid-template-columns: 4rem minmax(0, 1fr); }
 .rows b { color: var(--ink); }
+
+/* Citation figures */
+.cites { display: flex; flex-wrap: wrap; gap: 1.2rem 3.5rem; align-items: center; border-block: 1px solid var(--line); padding-block: 1.2rem; margin-block: 1rem 2rem; }
+.cites dl { display: flex; gap: 2.2rem; margin: 0; }
+.cites dt { color: var(--muted); }
+.cites dd { margin: 0; font: 700 1.65rem/1.2 "Schibsted Grotesk", "Segoe UI", sans-serif; color: var(--ink); }
+.cites p { color: var(--muted); margin-top: 0.6rem; }
+.btn.line { background: none; color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.btn.line:hover { background: var(--band); }
 
 /* Publication filters */
 .filters { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }

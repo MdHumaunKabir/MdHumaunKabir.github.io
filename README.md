@@ -1,4 +1,6 @@
-# Bioinformatics and Data Science Lab website
+# Bioinformatics, Data Science, and Biomedical Research Lab website
+
+(Kabir's Research Group)
 
 Static site for GitHub Pages.
 
@@ -9,6 +11,10 @@ Static site for GitHub Pages.
 3. Open `index.html` to check the result.
 
 The lab name is set once, near the top of `build.ps1`. Lab members go in `_pages/people.html`, where a template is ready to copy. The header, footer and profile links are in `_pages/_layout.html`. Colours are at the top of `assets/style.css`. The downloadable CV is `assets/Md_Humaun_Kabir_CV.pdf`; replace that file, keeping its name, when the CV changes.
+
+## Update the citation figures
+
+Run `powershell -ExecutionPolicy Bypass -File update-citations.ps1`. It reads Google Scholar, updates the Publications page and rebuilds the site. Publish afterwards as usual.
 
 ## Publish
 
