@@ -1,0 +1,53 @@
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Machine learning for brain signals and Bangla language</h1>
+      <p class="lead">{{lab}} studies how to decode EEG for brain&ndash;computer interfaces, and builds recognition and translation tools for Bangla speakers and signers.</p>
+      <p class="who">Led by <strong>Md. Humaun Kabir</strong>, Assistant Professor (on study leave)<br>
+        Department of Computer Science and Engineering<br>
+        Jamalpur Science &amp; Technology University, Bangladesh</p>
+      <div class="btns">
+        <a class="btn" href="publications.html">Read the publications</a>
+        <a href="people.html">Meet the lab</a>
+      </div>
+    </div>
+    <figure class="demo">
+      <svg id="eeg" viewBox="0 -12 480 242" role="img" aria-label="Simulated EEG trace above, and the part of it inside the chosen frequency band below">
+        <text x="0" y="4">Simulated EEG, 4 seconds</text>
+        <path id="raw"></path>
+        <text x="0" y="132" id="band-label"></text>
+        <path id="band"></path>
+      </svg>
+      <label for="freq">Frequency band to keep</label>
+      <input id="freq" type="range" min="3" max="34" value="10">
+      <output id="readout" for="freq"></output>
+      <figcaption>Move the slider to find the short bursts hidden in the noise, near 10 Hz and 22 Hz. Choosing useful bands is a key step in EEG decoding. Simulated data, for illustration only.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<div class="wrap">
+  <section>
+    <div class="sec-head"><h2>Research themes</h2><a href="research.html">All research and projects</a></div>
+    <div class="themes">
+      <div><h3><a href="research.html#eeg">EEG and brain&ndash;computer interfaces</a></h3>
+        <p>Decoding motor imagery, SSVEP and seizure activity from electroencephalography.</p></div>
+      <div><h3><a href="research.html#language">Sign language and Bangla NLP</a></h3>
+        <p>Bangla sign recognition, hand gestures, translation and name classification.</p></div>
+      <div><h3><a href="research.html#systems">Wireless and IoT systems</a></h3>
+        <p>MIMO-NOMA communication, and connected systems for campuses and cities.</p></div>
+      <div><h3><a href="research.html#bioimage">Bioimage analysis and bioinformatics</a></h3>
+        <p>Motif search, and classifying 3D <i>Drosophila</i> images with noisy labels.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Recent publications</h2><a href="publications.html">All publications</a></div>
+    <ul class="rows tight">
+      <li><span class="when">2026</span><div><h3><a href="https://doi.org/10.1016/j.bspc.2026.110925">MS-PIFNet: A Multi-Scale Parallel Interactive Frequency Network for Enhanced EEG-Based Motor Imagery Decoding in Brain&ndash;Computer Interfaces</a></h3><p class="meta">Biomedical Signal Processing and Control</p></div></li>
+      <li><span class="when">2026</span><div><h3><a href="https://doi.org/10.3389/fncom.2026.1843591">Hilbert-Domain Sub-Band Feature Framework for EEG-Based Seizure Detection</a></h3><p class="meta">Frontiers in Computational Neuroscience</p></div></li>
+      <li><span class="when">2025</span><div><h3><a href="https://doi.org/10.1016/j.sasc.2025.200230">Combining State-of-the-Art Pre-Trained Deep Learning Models: A Novel Approach for Bangla Sign Language Recognition Using Max Voting Ensemble</a></h3><p class="meta">Systems and Soft Computing</p></div></li>
+      <li><span class="when">2024</span><div><h3><a href="https://ieeexplore.ieee.org/document/10669579">A Methodological and Structural Review of Hand Gesture Recognition Across Diverse Data Modalities</a></h3><p class="meta">IEEE Access</p></div></li>
+    </ul>
+  </section>
+</div>
